@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Syntax Highlighted</title>
+<style>
+  body { background: #1e1e1e; color: #d4d4d4; font-family: 'Courier New', monospace; padding: 20px; }
+  pre { line-height: 1.5; }
+  .kw { color: #569cd6; font-weight: bold; }  /* Bold Blue[cite: 1] */
+  .type { color: #4ec9b0; }                  /* Teal[cite: 1] */
+  .num { color: #ce9178; }                   /* Orange[cite: 1] */
+  .str { color: #6a9955; }                   /* Warm Green[cite: 1] */
+  .com { color: #6c808f; font-style: italic; } /* Dim Gray[cite: 1] */
+  .err { text-decoration: underline red; }    /* Error[cite: 1] */
+</style>
+</head>
+<body>
+  <h2>Mini-C Syntax Highlighting (AST/Token Based)[cite: 1]</h2>
+  <pre><span class="com">// Factorial function in Mini-C</span> <span class="type">int</span> <span class="ident">factorial</span> <span class="op">(</span> <span class="type">int</span> <span class="ident">n</span> <span class="op">)</span> <span class="op">{</span> <span class="kw">if</span> <span class="op">(</span> <span class="ident">n</span> <span class="op">&lt;=</span> <span class="num">1</span> <span class="op">)</span> <span class="kw">return</span> <span class="num">1</span> <span class="op">;</span> <span class="kw">return</span> <span class="ident">n</span> <span class="op">*</span> <span class="ident">factorial</span> <span class="op">(</span> <span class="ident">n</span> <span class="op">-</span> <span class="num">1</span> <span class="op">)</span> <span class="op">;</span> <span class="op">}</span></pre>
+</body>
+</html>
